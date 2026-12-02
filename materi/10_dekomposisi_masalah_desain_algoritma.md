@@ -301,11 +301,11 @@ Perhatikan bahwa **dekomposisi** tadi menjadi tiga fungsi (`hitung_nilai_akhir`,
 
 ![Tampilan aplikasi Flow2Python](../.gitbook/assets/flow2python.png)
 
-Akses aplikasi: <https://flow2python.vercel.app/>
+Download aplikasi: <https://github.com/laksanabima/flow2python/releases/tag/v1.0.0>
 
 ## Langkah Praktikum
 
-1. Buka <https://flow2python.vercel.app/>.
+1. Buka *Flow2Python*.
 2. **Tentukan kasus** yang akan diselesaikan (misalnya menentukan bilangan ganjil/genap, atau menghitung diskon).
 3. **Susun flowchart** dengan simbol yang sesuai: mulai, input, proses, keputusan, output, selesai.
 4. **Periksa alur** — pastikan anak panah menghubungkan langkah dengan benar.
@@ -325,27 +325,6 @@ Akses aplikasi: <https://flow2python.vercel.app/>
 6. **Alur flowchart tidak jelas** — anak panah tidak terhubung dengan benar.
 7. **Lupa menguji algoritma** dengan contoh data sebelum diimplementasikan.
 
-# Kuis Cepat
-
-**1.** Apa yang dimaksud dengan dekomposisi masalah?
-
-**2.** Sebutkan tiga pertanyaan kunci dalam analisis input-output.
-
-**3.** Simbol flowchart apa yang digunakan untuk **keputusan/kondisi**?
-
-**4.** Apa perbedaan pseudocode dan program Python?
-
-**5.** Urutkan tahapan yang benar:
-
-```
-a) desain algoritma → dekomposisi → analisis input-output → pseudocode
-b) dekomposisi → analisis input-output → desain algoritma → pseudocode
-c) pseudocode → dekomposisi → analisis input-output → desain algoritma
-```
-
-**6.** Masalah "menghitung total belanja dengan diskon" dapat didekomposisi menjadi sub-masalah apa saja?
-
-**7.** Mengapa flowchart dan pseudocode dibuat **sebelum** menulis program?
 
 # Tugas
 
@@ -353,30 +332,24 @@ c) pseudocode → dekomposisi → analisis input-output → desain algoritma
 
 Untuk setiap kasus berikut, tentukan input, proses, dan output:
 
-1. Menghitung konversi suhu Celsius ke Fahrenheit.
-2. Menentukan bilangan ganjil atau genap.
-3. Menghitung tarif parkir berdasarkan durasi.
+1. Menghitung tarif parkir berdasarkan durasi.
+2. Menghitung berat badan ideal.
+3. menghitung diskon belanja berdasarkan total belanja.
+4. Menghitung konversi suhu Celsius memilih (Fahrenheit, Reamur, atau Kelvin).
 
-## Latihan 2: Desain Algoritma dan Pseudocode
+## Latihan 2: Pseudocode
 
-Pilih **satu** kasus dari Latihan 1, lalu:
-
-1. Lakukan dekomposisi masalah.
-2. Tuliskan algoritma (langkah berurutan).
-3. Tuliskan pseudocode dengan struktur yang benar.
+Buat Pseudocode untuk kasus pada Latihan 1. Pastikan pseudocode jelas, logis, dan mudah diikuti.
 
 ## Latihan 3: Flowchart
 
 Gambarkan flowchart dari pseudocode pada Latihan 2 menggunakan **Flow2Python**. Pastikan simbol yang digunakan benar dan alurnya jelas.
 
-## Latihan 4: Implementasi Python
-
-Terjemahkan pseudocode/flowchart tersebut menjadi program Python, lalu jalankan dan verifikasi hasilnya dengan minimal tiga kasus uji.
 
 ## Ketentuan
 
 1. Dikerjakan secara individu.
-2. Pseudocode, flowchart, dan program Python harus **konsisten** satu sama lain.
+2. Pseudocode dan flowchart harus **konsisten** satu sama lain.
 3. Flowchart dibuat menggunakan Flow2Python (sertakan screenshot).
-4. Program Python harus berjalan benar dan terverifikasi.
+4. Simpan hasil Program Python dari aplikasi Flow2Python.
 5. Kumpulkan pseudocode, screenshot flowchart, dan file program Python beserta outputnya.
