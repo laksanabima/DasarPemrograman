@@ -14,3 +14,4 @@
 * [Error: Klasifikasi, Pelaporan, dan Perbaikan](materi/7_error_reporting_dan_perbaikan.md)
 * [Ujian Tengah Semester (UTS)](materi/8_uts.md)
 * [Refactoring, Optimasi Organisasi Kode](materi/9_refactoring_optimisasi_organisasi_kode.md)
+* [Dekomposisi Desain Algoritma](materi/10_dekomposisi_masalah_desain_algoritma.md)
