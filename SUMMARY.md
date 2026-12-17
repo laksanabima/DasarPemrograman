@@ -16,4 +16,4 @@
 * [Refactoring, Optimasi Organisasi Kode](materi/9_refactoring_optimisasi_organisasi_kode.md)
 * [Dekomposisi Masalah dan Desain Algoritma](materi/10_dekomposisi_masalah_desain_algoritma.md)
 * [Praktikum Perancangan Algoritma dan Flowchart Lanjutan (Flow2Python)](materi/11_praktikum_flowchart_flow2python.md)
-* [Implementasi Program Lengkap, Integrasi Konsep, Studi Kasus Manajemen Data Sederhana, Dokumentasi dan Testing](materi/12_hands_on_lab_implementasi_manajemen_data_testing.md)
+* [Implementasi Program Lengkap, Manajemen Data, Dokumentasi dan Testing](materi/12_hands_on_lab_implementasi_manajemen_data_testing.md)
