@@ -34,9 +34,9 @@ RPS mengaitkan mata kuliah ini dengan tiga CPL:
 | **8**  | **UTS**              | Review minggu 1–7, debugging, trace execution, analisis kesalahan logika                                               |
 | **9**  | **03.3**             | Perbaikan logic/syntax error, refactoring, optimisasi kode, naming convention, comments, code organization             |
 | **10** | **04.1**             | Problem decomposition, algorithmic thinking, analisis input-output, desain algoritma, pseudocode dan flowchart         |
-| **11** | **04.2**             | Implementasi program lengkap, integrasi konsep, studi kasus manajemen data sederhana, dokumentasi dan testing          |
-| **12** | **04.3**             | Time complexity, space complexity, Big O, perbandingan solusi dan optimisasi performa                                  |
-| **13** | **01.1 / pengayaan** | Algoritma pencarian dan pengurutan, flowchart proses multi-langkah dan kondisi kompleks                                |
+| **11** | **01.1 / pengayaan** | Praktikum Flow2Python, flowchart lanjutan, sequence-selection-iteration dan pemrosesan list                             |
+| **12** | **04.2**             | Implementasi program lengkap, integrasi konsep, studi kasus manajemen data sederhana, dokumentasi dan testing          |
+| **13** | **04.3 / 01.1**      | Time complexity, space complexity, Big O, algoritma pencarian dan pengurutan, perbandingan solusi dan optimisasi performa |
 | **14** | **02.3 / pengayaan** | Unit testing, integration testing, edge case, boundary value, comprehensive test suite                                 |
 | **15** | **03.2 / pengayaan** | Advanced debugging, memory/performance profiling, debugging program multi-modul                                        |
 | **16** | **UAS**              | Evaluasi komprehensif konsep, implementasi, dan penyelesaian masalah program                                           |

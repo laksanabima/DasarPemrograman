@@ -14,9 +14,6 @@
 * [Error: Klasifikasi, Pelaporan, dan Perbaikan](materi/7_error_reporting_dan_perbaikan.md)
 * [Ujian Tengah Semester (UTS)](materi/8_uts.md)
 * [Refactoring, Optimasi Organisasi Kode](materi/9_refactoring_optimisasi_organisasi_kode.md)
-<<<<<<< HEAD
 * [Dekomposisi Masalah dan Desain Algoritma](materi/10_dekomposisi_masalah_desain_algoritma.md)
-* [Implementasi Program Lengkap dan Manajemen Data Sederhana](materi/11_implementasi_program_lengkap_integrasi_konsep_manajemen_data.md)
-=======
-* [Dekomposisi Desain Algoritma](materi/10_dekomposisi_masalah_desain_algoritma.md)
->>>>>>> 90f96b97df2cebeaac122980a8d09b77b8bc53b5
+* [Praktikum Perancangan Algoritma dan Flowchart Lanjutan (Flow2Python)](materi/11_praktikum_flowchart_flow2python.md)
+* [Implementasi Program Lengkap, Integrasi Konsep, Studi Kasus Manajemen Data Sederhana, Dokumentasi dan Testing](materi/12_hands_on_lab_implementasi_manajemen_data_testing.md)
